@@ -8,13 +8,13 @@
 
 stdenvNoCC.mkDerivation {
   pname = "noctalia-bb-auth";
-  version = "1.1.1";
+  version = "1.1.2";
 
   src = fetchFromGitHub {
     owner = "branrgx";
     repo = "noctalia-plugins";
-    rev = "409d26d29faae6ed2fa1cbd44efba3d8f0eaa097";
-    hash = "sha256-e7/A5VuzKkgp3RM1JtwfNqioi+S1SGAJ1QlUIE18Ub8=";
+    rev = "6015628266f16ba13deb22ff9715f19caf1ca32c";
+    hash = "sha256-t7Mv7NlgeyoC0d24tO9Ocvk8E8aYuT9vmsUw5znDoLI=";
   };
 
   patches = [ ./noctalia-bb-auth-compat.patch ];
